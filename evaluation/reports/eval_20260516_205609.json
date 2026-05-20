@@ -1,0 +1,180 @@
+{
+  "summary": {
+    "timestamp": "2026-05-16T20:56:09.948493",
+    "use_rag": true,
+    "total_cases": 9,
+    "passed": 9,
+    "failed": 0,
+    "pass_rate": 100.0,
+    "code_success_rate": 100.0,
+    "keyword_accuracy": 100.0,
+    "chart_success_rate": 100.0,
+    "avg_latency": 2.97,
+    "max_latency": 3.8,
+    "min_latency": 1.82,
+    "by_category": {
+      "simple_query": {
+        "total": 5,
+        "passed": 5
+      },
+      "aggregation": {
+        "total": 2,
+        "passed": 2
+      },
+      "visualization": {
+        "total": 2,
+        "passed": 2
+      }
+    },
+    "by_difficulty": {
+      "easy": {
+        "total": 9,
+        "passed": 9
+      }
+    }
+  },
+  "details": [
+    {
+      "case_id": "simple_01",
+      "question": "一共有多少条订单数据？",
+      "success": true,
+      "code_success": true,
+      "keyword_pass": true,
+      "chart_pass": true,
+      "latency": 3.33,
+      "output_preview": "订单数据总条数: 200\n  []",
+      "error": "",
+      "matched_keywords": [
+        "200"
+      ],
+      "missed_keywords": []
+    },
+    {
+      "case_id": "simple_02",
+      "question": "数据中有哪些城市？",
+      "success": true,
+      "code_success": true,
+      "keyword_pass": true,
+      "chart_pass": true,
+      "latency": 3.05,
+      "output_preview": "数据中包含的城市：\n武汉\n南京\n深圳\n广州\n北京\n杭州\n上海\n成都\n  []",
+      "error": "",
+      "matched_keywords": [
+        "北京",
+        "上海",
+        "广州",
+        "深圳"
+      ],
+      "missed_keywords": []
+    },
+    {
+      "case_id": "simple_03",
+      "question": "总销售额是多少？",
+      "success": true,
+      "code_success": true,
+      "keyword_pass": true,
+      "chart_pass": true,
+      "latency": 2.01,
+      "output_preview": "所有订单的总销售额为: 2044344.62 元\n  []",
+      "error": "",
+      "matched_keywords": [
+        "销售额"
+      ],
+      "missed_keywords": []
+    },
+    {
+      "case_id": "simple_04",
+      "question": "平均每笔订单的销售额是多少？",
+      "success": true,
+      "code_success": true,
+      "keyword_pass": true,
+      "chart_pass": true,
+      "latency": 2.45,
+      "output_preview": "平均每笔订单的销售额: 10221.72 元\n  []",
+      "error": "",
+      "matched_keywords": [
+        "平均"
+      ],
+      "missed_keywords": []
+    },
+    {
+      "case_id": "simple_05",
+      "question": "员工数据中有多少人在职？",
+      "success": true,
+      "code_success": true,
+      "keyword_pass": true,
+      "chart_pass": true,
+      "latency": 1.82,
+      "output_preview": "当前在职员工数量: 83\n  []",
+      "error": "",
+      "matched_keywords": [
+        "在职"
+      ],
+      "missed_keywords": []
+    },
+    {
+      "case_id": "agg_01",
+      "question": "哪个城市的总销售额最高？",
+      "success": true,
+      "code_success": true,
+      "keyword_pass": true,
+      "chart_pass": true,
+      "latency": 3.8,
+      "output_preview": "各城市总销售额:\n城市\n武汉    298133.11\n成都    285882.95\n广州    266822.19\n南京    257704.54\n深圳    248678.24\n杭州    243340.27\n上海    230838.63\n北京    212944.69\n\n总销售额最高的城市: 武汉\n  ['chart_20260516_205558.png']",
+      "error": "",
+      "matched_keywords": [
+        "最高",
+        "销售额"
+      ],
+      "missed_keywords": []
+    },
+    {
+      "case_id": "agg_03",
+      "question": "各部门的平均月薪是多少？",
+      "success": true,
+      "code_success": true,
+      "keyword_pass": true,
+      "chart_pass": true,
+      "latency": 3.49,
+      "output_preview": "部门\n人事部    36392.478261\n技术部    29890.136364\n市场部    29790.631579\n运营部    28020.347826\n财务部    27294.230769\n\n平均月薪最高的部门: 人事部\n  ['chart_20260516_205601.png']",
+      "error": "",
+      "matched_keywords": [
+        "技术部",
+        "市场部",
+        "平均"
+      ],
+      "missed_keywords": []
+    },
+    {
+      "case_id": "viz_01",
+      "question": "画一个各城市销售额的柱状图",
+      "success": true,
+      "code_success": true,
+      "keyword_pass": true,
+      "chart_pass": true,
+      "latency": 3.74,
+      "output_preview": "城市\n武汉    298133.11\n成都    285882.95\n广州    266822.19\n南京    257704.54\n深圳    248678.24\n杭州    243340.27\n上海    230838.63\n北京    212944.69\n\n总销售额最高的城市: 武汉\n  ['chart_20260516_205605.png']",
+      "error": "",
+      "matched_keywords": [
+        "城市",
+        "销售"
+      ],
+      "missed_keywords": []
+    },
+    {
+      "case_id": "viz_03",
+      "question": "画一个各部门人数的柱状图",
+      "success": true,
+      "code_success": true,
+      "keyword_pass": true,
+      "chart_pass": true,
+      "latency": 3.0,
+      "output_preview": " 部门  人数\n人事部  23\n运营部  23\n技术部  22\n市场部  19\n财务部  13\n  ['chart_20260516_205608.png']",
+      "error": "",
+      "matched_keywords": [
+        "部门"
+      ],
+      "missed_keywords": []
+    }
+  ]
+}
